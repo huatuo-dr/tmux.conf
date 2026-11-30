@@ -1,0 +1,7 @@
+[keys]
+focus_pane_left = ["prefix+left", "prefix+h"]
+focus_pane_down = ["prefix+down", "prefix+j"]
+focus_pane_up = ["prefix+up", "prefix+k"]
+focus_pane_right = ["prefix+right", "prefix+l"]
+next_workspace = "prefix+shift+j"
+previous_workspace = "prefix+shift+k"
